@@ -1,9 +1,20 @@
 @charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+  :root { 
+    --fonte-padrao: Verdana, Geneva, Tahoma, sans-serif
+    --fonte1: 'Passion One', cursive;
+    --fonte2: 'Sriracha', cursive;
+  }
 * { margin: 0;
     padding: 0;
-      box-sizing: border-box;}
+      box-sizing: border-box;
+    font-family: var(--fonte-padrao)}
 
-body { background-color: darkgrey;
+html,body { background-color: darkgrey;
       min-height: 100vh;}
 
 header { background-color: black;
@@ -11,11 +22,13 @@ header { background-color: black;
          text-align: center;
          padding: 50px;
          font-size: 1.5em;
-         font-family: 'Arial', sans-serif;}
+         font-family: var(--fonte1);}
 
 header > h1 { font-size: 2.5em; 
               margin: 0;
               font-variant: small-caps;
+              font-family: var(--fonte1);
+              font-size: 10vw  ;
             
             
             }
@@ -37,6 +50,9 @@ header > h1 { font-size: 2.5em;
                   padding-bottom: 10vh;
                   line-height: 2em;
                   padding-left: 30px;
+                  font-family: var(--fonte2);
+                  font-size: 4vw;
+
               }
 
                
@@ -48,12 +64,15 @@ header > h1 { font-size: 2.5em;
 
               }
               section.imagem {
-                  background-color: rgba(16, 16, 16, 0.753);
+                  background-color: rgba(16, 16, 16, 0.673);
                   color: white;
+                  
+                  padding: 5px;
               }
               section.imagem > p {
                   background-color: rgba(0, 0, 0, 0.293);
                   width: 400px;
+                  display: inline-block;
               }
                   
 
