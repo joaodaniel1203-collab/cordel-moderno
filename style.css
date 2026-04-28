@@ -1,6 +1,26 @@
 @charset "UTF-8";
 
-@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+.passion-one-regular {
+  font-family: "Passion One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.passion-one-bold {
+  font-family: "Passion One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.passion-one-black {
+  font-family: "Passion One", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+
 
 @import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
 
@@ -21,58 +41,71 @@ header { background-color: black;
          color: white;
          text-align: center;
          padding: 50px;
-         font-size: 1.5em;
-         font-family: var(--fonte1);}
+         font-size: 1,6em;
+         font-family:Passion One, cursive;}
 
 header > h1 { font-size: 2.5em; 
               margin: 0;
               font-variant: small-caps;
               font-family: var(--fonte1);
-              font-size: 10vw  ;
+              font-size: 8vw  ;
             
-            
-            }
-            header > p { font-size: 1.2em;
+ }header > p { font-size: 1.2em;
               margin-top: 10px;
               padding-bottom: 50px;
 
             }
-             header a, footer a {
+header a, footer a {
                   color: white;
                   text-decoration: none
                   ;
               }
-              header a:hover, footer a:hover { text-decoration: underline;}
+header a:hover, footer a:hover { text-decoration: underline;}
               main { display: flex;
               flex-wrap: wrap;}
-              section{
+section{
                   padding-top: 10vh ;
-                  padding-bottom: 10vh;
+                  padding-bottom: 10px;
                   line-height: 2em;
                   padding-left: 30px;
                   font-family: var(--fonte2);
                   font-size: 4vw;
+                  box-shadow: 6px 9px 13px rgb(0, 0, 0);
 
               }
 
                
-              section.normal{
+section.normal{
             background-color: rgb(255, 255, 255);
             color: black;
 
 
 
               }
-              section.imagem {
+section.imagem {
                   background-color: rgba(16, 16, 16, 0.673);
                   color: white;
-                  
-                  padding: 5px;
+                  box-shadow: 6px 9px 13px rgb(0, 0, 0);
+                  padding: 30px;
+                  background-attachment: fixed;
               }
-              section.imagem > p {
-                  background-color: rgba(0, 0, 0, 0.293);
+section.imagem > p {
+                  background-color: rgba(0, 0, 0, 0.441);
                   width: 400px;
-                  display: inline-block;
+                  display: inline-block;      padding-bottom: 10px;
+                  text-align: justify;
+                  padding: 20px;
+                  text-shadow: 2px 2px 2px black;
+              }
+section#img01{
+                background-image: url(imagens/background001.jpg);
+                background-position: right;background-size: cover;
+                box-shadow: 6px 9px 13px rgb(0, 0, 0);
+              }
+section#img02{
+                background-image: url(imagens/background002.jpg);
+                background-position: left;
+                background-size: cover;
               }
                   
 
